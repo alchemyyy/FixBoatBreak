@@ -15,8 +15,7 @@ Stops boats from randomly breaking after landing.
 
 Jars are in `fabric/build/libs`, `forge/build/libs`, and `neoforge/build/libs`.
 
-Discord: https://discord.gg/3TCfgHx7gv
-
 ## Credits
 
 - Alchemyyy
+- Discord: https://discord.gg/3TCfgHx7gv
